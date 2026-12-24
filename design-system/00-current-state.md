@@ -1,7 +1,8 @@
 # Current state audit
 
 What the app looks like and how it behaves today, read from the source at the
-commit this branch started from. Everything in the refresh is measured against
+commit this branch started from and then checked in the running app (see
+"Checked in the running app" below). Everything in the refresh is measured against
 this. File references are relative to `packages/`.
 
 Live keystroke and tap counts for the current app are in
@@ -93,7 +94,7 @@ outline). Screens mix solid and outline icons at the same size.
 
 Inputs change border colour and gain a 1px shadow. Button-like table cells and
 checkboxes get a small drop shadow (`table.tsx`). `Button` defines no focus
-style of its own. There is no single focus treatment, and in several places
+style of its own, so buttons fall back to the browser's outline. There is no single focus treatment, and in several places
 focus is hard to see.
 
 ## 2. Structure and navigation
@@ -140,7 +141,7 @@ Source: `desktop-client/src/components/transactions/TransactionsTable.tsx`,
 - **Enter saves the new row from any field** and opens another with the same
   date, focused on Date. Ctrl/Cmd+Enter saves and closes.
 - **Tab** commits a cell and moves right. From the last data cell it goes to
-  Cancel, then Add. Tab cannot leave the row: it bounces.
+  Cancel, then Add, and stops there.
 - In existing rows, **Enter** commits and moves down the same column; Tab moves
   right and wraps to the next row. A single click opens a cell for editing.
 - **Autocompletes** open on focus with nothing highlighted. After typing, the
@@ -208,7 +209,41 @@ Source: `desktop-client/src/components/mobile/`.
   offers no undo.
 - The viewport meta disables zoom (`user-scalable=no`).
 
-## 4. What this means for the refresh
+## 4. Checked in the running app
+
+The behaviour above was then exercised in a production build of this branch
+(Actual 26.12.0, demo budget, headless Chromium driven by Playwright; mobile
+at 390×844 with touch). The source reading held. These points were only
+visible in the running app:
+
+- **Focus looks different on every kind of control.** Text inputs show a 1px
+  purple shadow, buttons and checkbox cells show the browser's blue outline,
+  and the transaction table shows nothing when it has focus.
+- **The keyboard cannot reach the work.** The transaction table is 43 Tab
+  presses from page load. Budgeted cells are not tab stops at all: 82 presses
+  went round the page without landing on one.
+- **The date picker opens on focus**, so after every save it reopens over the
+  top rows of the table, including the transaction just added.
+- **Enter on an untouched new row** closes the picker, and a second Enter
+  saves an empty 0.00 transaction.
+- **An unknown payee is created the moment Tab is pressed**, before the
+  transaction is saved, and stays if the row is cancelled.
+- **Escape in Notes** closes the new row and discards everything typed.
+  Escape in an existing row or a payee name restores the text but stays in
+  the field with the caret at the end, so the next typing is appended.
+- **In the schedule form Tab does not accept the highlighted match**; the
+  field is left empty. In the transaction table it does.
+- **The rule editor opens with focus on the dialog**, not a field, and its
+  field and operator menus hold Tab while open.
+- **Mobile:** the bottom bar shows Budget, Transaction and Accounts; Reports,
+  Schedules and Settings appear when the bar is dragged up. The first tap on
+  another field while the amount is active only leaves the amount. A
+  transaction can be saved at 0.00 without touching the amount. `5+5` in the
+  amount gives 5.05. Back discards the form without a word.
+- **Undo on the desktop budget** (Ctrl+Z after changing an amount) had no
+  effect in three runs. On mobile the same change shows an Undo toast.
+
+## 5. What this means for the refresh
 
 1. The token architecture is right. The refresh changes values at the
    foundation layer and adds a small number of tokens; it does not replace the
