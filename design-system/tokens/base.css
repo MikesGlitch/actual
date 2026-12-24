@@ -1,0 +1,115 @@
+/* Actual Budget design refresh: theme-independent tokens.
+   Colour lives in tokens.css (generated from tokens.json). Everything here is
+   the same in light, dark and midnight. */
+:root {
+  /* Type */
+  --font-sans:
+    'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+  --font-features-number: 'tnum', 'ss01', 'ss04';
+
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 22px;
+  --text-3xl: 28px;
+  --text-4xl: 40px;
+
+  --leading-2xs: 16px;
+  --leading-xs: 16px;
+  --leading-sm: 20px;
+  --leading-md: 20px;
+  --leading-lg: 24px;
+  --leading-xl: 24px;
+  --leading-2xl: 28px;
+  --leading-3xl: 34px;
+  --leading-4xl: 44px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Space: 4px grid, with 2px for hairline nudges */
+  --space-0: 0;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-sheet: 16px;
+  --radius-pill: 999px;
+
+  /* Control heights. Desktop uses sm/md; touch layouts use touch/touch-lg. */
+  --control-xs: 24px;
+  --control-sm: 28px;
+  --control-md: 32px;
+  --control-lg: 40px;
+  --control-touch: 44px;
+  --control-touch-lg: 52px;
+
+  /* Rows */
+  --row-table: 32px;
+  --row-menu: 28px;
+  --row-list-touch: 52px;
+  --row-transaction-touch: 60px;
+
+  /* Borders and focus */
+  --border-width: 1px;
+  --focus-width: 2px;
+  --focus-offset: 2px;
+
+  /* Elevation. Persistent surfaces use a border; only transient ones lift. */
+  --shadow-overlay:
+    0 0 0 1px var(--color-border), 0 4px 8px -2px var(--color-shadowColor),
+    0 12px 24px -6px var(--color-shadowColor);
+  --shadow-modal:
+    0 0 0 1px var(--color-border), 0 24px 48px -12px var(--color-shadowColor),
+    0 8px 16px -8px var(--color-shadowColor);
+  --shadow-sheet: 0 -8px 32px -8px var(--color-shadowColor);
+  --shadow-bar: 0 -1px 0 var(--color-border);
+
+  /* Motion */
+  --duration-instant: 80ms;
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Layers */
+  --z-sticky: 10;
+  --z-bar: 20;
+  --z-overlay: 30;
+  --z-modal: 40;
+  --z-toast: 50;
+
+  /* Layout */
+  --sidebar-width: 240px;
+  --titlebar-height: 36px;
+  --tabbar-height: 56px;
+  --content-max: 1180px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-instant: 0ms;
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}
