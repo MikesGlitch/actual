@@ -1857,7 +1857,7 @@ mark {
   font-weight: var(--weight-medium);
 }
 .cal .out {
-  color: var(--color-textDisabled);
+  color: var(--color-textTertiary);
 }
 .cal .today {
   box-shadow: inset 0 0 0 1px var(--color-borderControl);
