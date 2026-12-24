@@ -327,7 +327,7 @@ anchored to the thing being changed, never a modal.
 3. **Text.** 13px `--color-textSecondary`. One or two sentences: what will
    change and what cannot be undone.
 4. **Input** (only where the action needs an answer). The transfer category
-   for a category in use; the typed word for an irreversible reset.
+   for a category in use.
 5. **Buttons.** Right aligned: Cancel with its `Esc` key cap, then the
    confirming button with its `Enter` key cap. The confirming button is
    labelled with the action ("Edit anyway", "Merge 3 payees", "Delete and
@@ -336,15 +336,14 @@ anchored to the thing being changed, never a modal.
 
 ### Variants and sizes
 
-| Confirmation                                                       | Anchor                  | Default focus                                                                             |
-| ------------------------------------------------------------------ | ----------------------- | ----------------------------------------------------------------------------------------- |
-| Edit a reconciled transaction's amount, payee, account or date     | The cell                | Edit anyway                                                                               |
-| Delete a reconciled transaction                                    | The row                 | Delete anyway                                                                             |
-| Merge payees                                                       | The selection bar       | Merge                                                                                     |
-| Delete a category in use                                           | The row                 | The transfer category field; the confirming button is disabled until a category is chosen |
-| A bulk action whose selection includes reconciled rows             | The selection bar       | Cancel                                                                                    |
-| Close an account                                                   | The account menu button | The first field of the existing close form                                                |
-| Reset sync and the other irreversible actions in Advanced settings | The action's button     | The typed-word field; the confirming button is disabled until the word matches            |
+| Confirmation                                                   | Anchor                  | Default focus                                                                             |
+| -------------------------------------------------------------- | ----------------------- | ----------------------------------------------------------------------------------------- |
+| Edit a reconciled transaction's amount, payee, account or date | The cell                | Edit anyway                                                                               |
+| Delete a reconciled transaction                                | The row                 | Delete anyway                                                                             |
+| Merge payees                                                   | The selection bar       | Merge                                                                                     |
+| Delete a category in use                                       | The row                 | The transfer category field; the confirming button is disabled until a category is chosen |
+| A bulk action whose selection includes reconciled rows         | The selection bar       | Cancel                                                                                    |
+| Close an account                                               | The account menu button | The first field of the existing close form                                                |
 
 ### States
 
@@ -362,8 +361,8 @@ the thing they asked it for: they pressed Enter on a reconciled cell, pressed
 D on a reconciled row, chose Merge. In those cases one more Enter confirms,
 so the kept confirmation costs one key. When the consequence reaches further
 than what was asked (a bulk action that happens to include reconciled rows,
-anything in Advanced settings), focus starts on Cancel or on the required
-input, and confirming takes a deliberate Tab or typed answer.
+a category in use), focus starts on Cancel or on the required input, and
+confirming takes a deliberate Tab or an answer.
 
 | Key            | Result                                                                                         |
 | -------------- | ---------------------------------------------------------------------------------------------- |
@@ -396,9 +395,7 @@ full width. Swipe down or a tap outside cancels.
 - [desktop/reconcile.html#edit-reconciled](../mockups/desktop/reconcile.html#edit-reconciled)
 - [desktop/payees.html#merge](../mockups/desktop/payees.html#merge)
 - [desktop/budget.html#delete](../mockups/desktop/budget.html#delete)
-- [desktop/settings.html#advanced](../mockups/desktop/settings.html#advanced)
 - [mobile/reconcile.html#edit-reconciled](../mockups/mobile/reconcile.html#edit-reconciled)
-- [mobile/payees.html#select](../mockups/mobile/payees.html#select)
 
 ## Mobile sheet
 

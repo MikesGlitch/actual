@@ -142,7 +142,9 @@ tables built on the same parts.
    `--color-borderStrong` bottom line. Padding 6px 8px 6px 12px, text 12/16 in
    `--color-textSecondary`. Left: key caps with their meaning, or the
    [inline save confirmation](overlays.md#inline-save-confirmation). Right:
-   Cancel, then Add (primary), both 24px.
+   Cancel, then Add (primary), both 24px. The Enter hint follows the state:
+   "save and add another" normally, "accept and move on" while a list or
+   calendar holds a pending choice.
 6. **Cleared mark.** An 18px circle with a 1.5px `--color-borderControl`
    outline. Cleared: filled `--color-numberPositive` with a 12px check in
    `--color-background`. Reconciled: no outline, a 14px padlock in
@@ -650,7 +652,7 @@ targets accept typing directly
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
 | Tap a row                             | Open it, or act in place                                                                                               |                                                       |
 | Tap a budget column                   | Budgeted: edit on the keypad. Spent: the category's transactions. Balance: the balance sheet. Name: the category sheet |                                                       |
-| Swipe left on a row                   | Reveal its actions. A full swipe runs the last one (Delete)                                                            | The same actions are in the row's own screen or sheet |
+| Swipe left on a row                   | Reveal its actions; a tap on one runs it (as today)                                                                    | The same actions are in the row's own screen or sheet |
 | Long-press a row                      | Enter selection mode with that row selected; taps then add or remove rows                                              | "Select" in the screen's menu sheet                   |
 | Press and drag (accounts, categories) | Reorder                                                                                                                | "Move up" and "Move down" in the row's sheet          |
 | Pull down on a list                   | Sync                                                                                                                   | The sync button in the top bar                        |

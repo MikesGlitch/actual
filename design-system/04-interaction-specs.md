@@ -148,15 +148,18 @@ the situation or where the consequence is not visible on screen:
 - editing or deleting a **reconciled** transaction (one confirmation),
 - **merging** payees,
 - deleting a **category that is in use** (it needs a transfer target),
-- **closing** an account, resetting sync, and the other actions in Advanced
-  settings.
+- **closing** an account (its existing form).
+
+The actions in Advanced settings (reset cache, repair, reset sync) run on a
+click today and still do; see the suggestions in the
+[decisions log](05-decisions-log.md).
 
 Kept confirmations are popovers anchored to the thing being changed (small
 sheets on mobile). Escape always cancels. Enter activates the focused button:
 focus starts on the confirming button when the user asked for exactly this
 (edit or delete one reconciled row, merge the selected payees), and on Cancel
 or the required input when the consequence is wider (a bulk action that
-includes reconciled rows, a category in use, Advanced settings).
+includes reconciled rows, a category in use).
 
 ### 1.8 Shortcuts added
 

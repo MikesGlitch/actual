@@ -95,119 +95,119 @@ black for OLED screens and low light.
 
 **Surfaces**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `backgroundPage` | `#f5f5fa` ink50 | `#14131a` ink900 | `#000000` black |
-| `background` | `#ffffff` white | `#1b1b23` ink850 | `#0c0b11` ink950 |
-| `backgroundRaised` | `#ffffff` white | `#25242d` ink800 | `#14131a` ink900 |
-| `backgroundSunken` | `#fbfbfe` ink25 | `#14131a` ink900 | `#000000` black |
-| `backgroundHover` | `#f0eff5` ink75 | `#25242d` ink800 | `#14131a` ink900 |
-| `backgroundActive` | `#e7e7ee` ink100 | `#302f39` ink750 | `#1b1b23` ink850 |
-| `backgroundSelected` | `#f2ebfe` purple100 | `#2d2352` | `#221a40` |
+| Token                | Light               | Dark             | Midnight         |
+| -------------------- | ------------------- | ---------------- | ---------------- |
+| `backgroundPage`     | `#f5f5fa` ink50     | `#14131a` ink900 | `#000000` black  |
+| `background`         | `#ffffff` white     | `#1b1b23` ink850 | `#0c0b11` ink950 |
+| `backgroundRaised`   | `#ffffff` white     | `#25242d` ink800 | `#14131a` ink900 |
+| `backgroundSunken`   | `#fbfbfe` ink25     | `#14131a` ink900 | `#000000` black  |
+| `backgroundHover`    | `#f0eff5` ink75     | `#25242d` ink800 | `#14131a` ink900 |
+| `backgroundActive`   | `#e7e7ee` ink100    | `#302f39` ink750 | `#1b1b23` ink850 |
+| `backgroundSelected` | `#f2ebfe` purple100 | `#2d2352`        | `#221a40`        |
 
 **Lines and focus**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `border` | `#e7e7ee` ink100 | `#302f39` ink750 | `#25242d` ink800 |
-| `borderStrong` | `#cac9d3` ink200 | `#3d3b47` ink700 | `#302f39` ink750 |
-| `borderControl` | `#898894` ink400 | `#7a7985` ink450 | `#7a7985` ink450 |
-| `focusRing` | `#8719e0` purple500 | `#a368fc` purple300 | `#a368fc` purple300 |
+| Token           | Light               | Dark                | Midnight            |
+| --------------- | ------------------- | ------------------- | ------------------- |
+| `border`        | `#e7e7ee` ink100    | `#302f39` ink750    | `#25242d` ink800    |
+| `borderStrong`  | `#cac9d3` ink200    | `#3d3b47` ink700    | `#302f39` ink750    |
+| `borderControl` | `#898894` ink400    | `#7a7985` ink450    | `#7a7985` ink450    |
+| `focusRing`     | `#8719e0` purple500 | `#a368fc` purple300 | `#a368fc` purple300 |
 
 **Text**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `text` | `#14131a` ink900 | `#f0eff5` ink75 | `#e7e7ee` ink100 |
+| Token           | Light            | Dark             | Midnight         |
+| --------------- | ---------------- | ---------------- | ---------------- |
+| `text`          | `#14131a` ink900 | `#f0eff5` ink75  | `#e7e7ee` ink100 |
 | `textSecondary` | `#52515d` ink600 | `#cac9d3` ink200 | `#cac9d3` ink200 |
-| `textTertiary` | `#6b6a77` ink500 | `#aaa9b5` ink300 | `#aaa9b5` ink300 |
-| `textDisabled` | `#aaa9b5` ink300 | `#6b6a77` ink500 | `#6b6a77` ink500 |
+| `textTertiary`  | `#6b6a77` ink500 | `#aaa9b5` ink300 | `#aaa9b5` ink300 |
+| `textDisabled`  | `#aaa9b5` ink300 | `#6b6a77` ink500 | `#6b6a77` ink500 |
 
 **Accent**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `accent` | `#8719e0` purple500 | `#9446ed` purple400 | `#9446ed` purple400 |
-| `accentHover` | `#7a0ecc` purple600 | `#8719e0` purple500 | `#8719e0` purple500 |
-| `accentActive` | `#690cb0` purple700 | `#7a0ecc` purple600 | `#7a0ecc` purple600 |
-| `accentContrast` | `#ffffff` white | `#ffffff` white | `#ffffff` white |
-| `accentText` | `#8719e0` purple500 | `#b990ff` purple200 | `#b990ff` purple200 |
-| `accentBorder` | `#8719e0` purple500 | `#a368fc` purple300 | `#a368fc` purple300 |
-| `accentSubtle` | `#f2ebfe` purple100 | `#2d2352` | `#221a40` |
+| Token              | Light               | Dark                | Midnight            |
+| ------------------ | ------------------- | ------------------- | ------------------- |
+| `accent`           | `#8719e0` purple500 | `#9446ed` purple400 | `#9446ed` purple400 |
+| `accentHover`      | `#7a0ecc` purple600 | `#8719e0` purple500 | `#8719e0` purple500 |
+| `accentActive`     | `#690cb0` purple700 | `#7a0ecc` purple600 | `#7a0ecc` purple600 |
+| `accentContrast`   | `#ffffff` white     | `#ffffff` white     | `#ffffff` white     |
+| `accentText`       | `#8719e0` purple500 | `#b990ff` purple200 | `#b990ff` purple200 |
+| `accentBorder`     | `#8719e0` purple500 | `#a368fc` purple300 | `#a368fc` purple300 |
+| `accentSubtle`     | `#f2ebfe` purple100 | `#2d2352`           | `#221a40`           |
 | `accentSubtleText` | `#690cb0` purple700 | `#dac4ff` purple150 | `#dac4ff` purple150 |
 
 **Money**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
+| Token            | Light              | Dark               | Midnight           |
+| ---------------- | ------------------ | ------------------ | ------------------ |
 | `numberPositive` | `#0c6b58` green800 | `#65d6ad` green300 | `#65d6ad` green300 |
-| `numberNegative` | `#cf1124` red600 | `#ff9b9b` red200 | `#ff9b9b` red200 |
-| `numberNeutral` | `#6b6a77` ink500 | `#aaa9b5` ink300 | `#aaa9b5` ink300 |
+| `numberNegative` | `#cf1124` red600   | `#ff9b9b` red200   | `#ff9b9b` red200   |
+| `numberNeutral`  | `#6b6a77` ink500   | `#aaa9b5` ink300   | `#aaa9b5` ink300   |
 
 **Status**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `success` | `#27ab83` green500 | `#3ebd93` green400 | `#3ebd93` green400 |
-| `successText` | `#0c6b58` green800 | `#8eedc7` green200 | `#8eedc7` green200 |
-| `successSubtle` | `#effcf6` green100 | `#0f3d3a` | `#10302b` |
-| `successBorder` | `#65d6ad` green300 | `#147d64` green700 | `#147d64` green700 |
-| `warning` | `#e6bb20` orange500 | `#f5e35d` orange300 | `#f5e35d` orange300 |
-| `warningText` | `#87540d` orange800 | `#fcf088` orange200 | `#fcf088` orange200 |
-| `warningSubtle` | `#fffbea` orange100 | `#3d3312` | `#332b10` |
+| Token           | Light               | Dark                | Midnight            |
+| --------------- | ------------------- | ------------------- | ------------------- |
+| `success`       | `#27ab83` green500  | `#3ebd93` green400  | `#3ebd93` green400  |
+| `successText`   | `#0c6b58` green800  | `#8eedc7` green200  | `#8eedc7` green200  |
+| `successSubtle` | `#effcf6` green100  | `#0f3d3a`           | `#10302b`           |
+| `successBorder` | `#65d6ad` green300  | `#147d64` green700  | `#147d64` green700  |
+| `warning`       | `#e6bb20` orange500 | `#f5e35d` orange300 | `#f5e35d` orange300 |
+| `warningText`   | `#87540d` orange800 | `#fcf088` orange200 | `#fcf088` orange200 |
+| `warningSubtle` | `#fffbea` orange100 | `#3d3312`           | `#332b10`           |
 | `warningBorder` | `#e6bb20` orange500 | `#b88115` orange700 | `#b88115` orange700 |
-| `error` | `#e12d39` red500 | `#e12d39` red500 | `#e12d39` red500 |
-| `errorText` | `#cf1124` red600 | `#ff9b9b` red200 | `#ff9b9b` red200 |
-| `errorSubtle` | `#fff1f1` red50 | `#4a1c2a` | `#3d1620` |
-| `errorBorder` | `#f86a6a` red300 | `#ab091e` red700 | `#ab091e` red700 |
-| `info` | `#2b8fed` blue500 | `#2b8fed` blue500 | `#2b8fed` blue500 |
-| `infoText` | `#0b5fa3` blue800 | `#8bcafd` blue200 | `#8bcafd` blue200 |
-| `infoSubtle` | `#e3f0ff` blue100 | `#0f3559` | `#102a45` |
-| `infoBorder` | `#66b5fa` blue300 | `#1271bf` blue700 | `#1271bf` blue700 |
+| `error`         | `#e12d39` red500    | `#e12d39` red500    | `#e12d39` red500    |
+| `errorText`     | `#cf1124` red600    | `#ff9b9b` red200    | `#ff9b9b` red200    |
+| `errorSubtle`   | `#fff1f1` red50     | `#4a1c2a`           | `#3d1620`           |
+| `errorBorder`   | `#f86a6a` red300    | `#ab091e` red700    | `#ab091e` red700    |
+| `info`          | `#2b8fed` blue500   | `#2b8fed` blue500   | `#2b8fed` blue500   |
+| `infoText`      | `#0b5fa3` blue800   | `#8bcafd` blue200   | `#8bcafd` blue200   |
+| `infoSubtle`    | `#e3f0ff` blue100   | `#0f3559`           | `#102a45`           |
+| `infoBorder`    | `#66b5fa` blue300   | `#1271bf` blue700   | `#1271bf` blue700   |
 
 **Sidebar**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `sidebarBackground` | `#ffffff` white | `#14131a` ink900 | `#000000` black |
-| `sidebarBorder` | `#dcdbe4` ink150 | `#302f39` ink750 | `#25242d` ink800 |
-| `sidebarText` | `#25242d` ink800 | `#e7e7ee` ink100 | `#e7e7ee` ink100 |
-| `sidebarTextSecondary` | `#6b6a77` ink500 | `#aaa9b5` ink300 | `#aaa9b5` ink300 |
-| `sidebarItemHover` | `#f0eff5` ink75 | `#25242d` ink800 | `#14131a` ink900 |
-| `sidebarItemSelected` | `#f2ebfe` purple100 | `#2d2352` | `#221a40` |
+| Token                     | Light               | Dark                | Midnight            |
+| ------------------------- | ------------------- | ------------------- | ------------------- |
+| `sidebarBackground`       | `#ffffff` white     | `#14131a` ink900    | `#000000` black     |
+| `sidebarBorder`           | `#dcdbe4` ink150    | `#302f39` ink750    | `#25242d` ink800    |
+| `sidebarText`             | `#25242d` ink800    | `#e7e7ee` ink100    | `#e7e7ee` ink100    |
+| `sidebarTextSecondary`    | `#6b6a77` ink500    | `#aaa9b5` ink300    | `#aaa9b5` ink300    |
+| `sidebarItemHover`        | `#f0eff5` ink75     | `#25242d` ink800    | `#14131a` ink900    |
+| `sidebarItemSelected`     | `#f2ebfe` purple100 | `#2d2352`           | `#221a40`           |
 | `sidebarItemSelectedText` | `#690cb0` purple700 | `#dac4ff` purple150 | `#dac4ff` purple150 |
 
 **Inverse (toasts, tooltips, selection bar)**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `inverseBackground` | `#1b1b23` ink850 | `#f0eff5` ink75 | `#e7e7ee` ink100 |
-| `inverseText` | `#ffffff` white | `#14131a` ink900 | `#14131a` ink900 |
-| `inverseTextSecondary` | `#cac9d3` ink200 | `#52515d` ink600 | `#52515d` ink600 |
-| `inverseAccentText` | `#b990ff` purple200 | `#690cb0` purple700 | `#690cb0` purple700 |
+| Token                  | Light               | Dark                | Midnight            |
+| ---------------------- | ------------------- | ------------------- | ------------------- |
+| `inverseBackground`    | `#1b1b23` ink850    | `#f0eff5` ink75     | `#e7e7ee` ink100    |
+| `inverseText`          | `#ffffff` white     | `#14131a` ink900    | `#14131a` ink900    |
+| `inverseTextSecondary` | `#cac9d3` ink200    | `#52515d` ink600    | `#52515d` ink600    |
+| `inverseAccentText`    | `#b990ff` purple200 | `#690cb0` purple700 | `#690cb0` purple700 |
 
 **Overlay**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `scrim` | `rgba(20, 19, 26, 0.45)` | `rgba(0, 0, 0, 0.60)` | `rgba(0, 0, 0, 0.65)` |
+| Token         | Light                    | Dark                  | Midnight              |
+| ------------- | ------------------------ | --------------------- | --------------------- |
+| `scrim`       | `rgba(20, 19, 26, 0.45)` | `rgba(0, 0, 0, 0.60)` | `rgba(0, 0, 0, 0.65)` |
 | `shadowColor` | `rgba(20, 19, 26, 0.14)` | `rgba(0, 0, 0, 0.50)` | `rgba(0, 0, 0, 0.60)` |
 
 **Charts**
 
-| Token | Light | Dark | Midnight |
-| --- | --- | --- | --- |
-| `chart1` | `#7a3ff2` | `#9887ef` | `#9887ef` |
-| `chart2` | `#008f76` | `#00a888` | `#00a888` |
-| `chart3` | `#d4571a` | `#e76624` | `#e76624` |
-| `chart4` | `#257de0` | `#338ced` | `#338ced` |
-| `chart5` | `#a87900` | `#d28e05` | `#d28e05` |
-| `chart6` | `#d6478a` | `#e24d8b` | `#e24d8b` |
-| `chart7` | `#008a17` | `#0aac23` | `#0aac23` |
-| `chartOther` | `#6b6a77` ink500 | `#898894` ink400 | `#898894` ink400 |
+| Token           | Light              | Dark               | Midnight           |
+| --------------- | ------------------ | ------------------ | ------------------ |
+| `chart1`        | `#7a3ff2`          | `#9887ef`          | `#9887ef`          |
+| `chart2`        | `#008f76`          | `#00a888`          | `#00a888`          |
+| `chart3`        | `#d4571a`          | `#e76624`          | `#e76624`          |
+| `chart4`        | `#257de0`          | `#338ced`          | `#338ced`          |
+| `chart5`        | `#a87900`          | `#d28e05`          | `#d28e05`          |
+| `chart6`        | `#d6478a`          | `#e24d8b`          | `#e24d8b`          |
+| `chart7`        | `#008a17`          | `#0aac23`          | `#0aac23`          |
+| `chartOther`    | `#6b6a77` ink500   | `#898894` ink400   | `#898894` ink400   |
 | `chartPositive` | `#0c6b58` green800 | `#65d6ad` green300 | `#65d6ad` green300 |
-| `chartNegative` | `#cf1124` red600 | `#ff9b9b` red200 | `#ff9b9b` red200 |
-| `chartGrid` | `#e7e7ee` ink100 | `#302f39` ink750 | `#25242d` ink800 |
+| `chartNegative` | `#cf1124` red600   | `#ff9b9b` red200   | `#ff9b9b` red200   |
+| `chartGrid`     | `#e7e7ee` ink100   | `#302f39` ink750   | `#25242d` ink800   |
 
 ### 2.4 Contrast
 
@@ -217,31 +217,31 @@ marks. No text role is held to the large-text threshold.
 
 The pairs that matter most are below. The complete list of checked pairs is in [tokens/contrast.md](tokens/contrast.md).
 
-| Foreground | Background | Use | Need | Light | Dark | Midnight |
-| --- | --- | --- | --- | --- | --- | --- |
-| `text` | `background` | Body text on tables, cards, inputs | 4.5 | 18.46 | 14.96 | 15.92 |
-| `text` | `backgroundPage` | Body text on the page | 4.5 | 16.98 | 16.15 | 17.06 |
-| `textSecondary` | `background` | Supporting text | 4.5 | 7.80 | 10.43 | 11.95 |
-| `textSecondary` | `backgroundPage` | Supporting text on the page | 4.5 | 7.17 | 11.26 | 12.81 |
-| `textTertiary` | `background` | Hints, placeholders, zero amounts | 4.5 | 5.31 | 7.37 | 8.45 |
-| `textTertiary` | `backgroundHover` | Hints on hover | 4.5 | 4.65 | 6.61 | 7.96 |
-| `accentContrast` | `accent` | Primary button label | 4.5 | 6.47 | 4.82 | 4.82 |
-| `accentText` | `background` | Links, accent text | 4.5 | 6.47 | 6.92 | 7.93 |
-| `accentSubtleText` | `accentSubtle` | Selected pill / nav item | 4.5 | 7.93 | 9.04 | 10.33 |
-| `focusRing` | `background` | Focus ring on surfaces | 3 | 6.47 | 4.84 | 5.55 |
-| `focusRing` | `backgroundSelected` | Focus ring on a selected row | 3 | 5.57 | 4.03 | 4.61 |
-| `borderControl` | `background` | Input / checkbox boundary | 3 | 3.49 | 3.99 | 4.57 |
-| `numberPositive` | `background` | Positive amount | 4.5 | 6.44 | 9.59 | 10.99 |
-| `numberNegative` | `background` | Negative amount | 4.5 | 5.59 | 8.48 | 9.72 |
-| `numberNegative` | `backgroundSelected` | Negative amount, selected row | 4.5 | 4.81 | 7.07 | 8.07 |
-| `errorText` | `errorSubtle` | Error banner / pill | 4.5 | 5.08 | 6.99 | 7.81 |
-| `warningText` | `warningSubtle` | Warning banner / pill | 4.5 | 6.13 | 10.69 | 12.02 |
-| `successText` | `successSubtle` | Success banner / pill | 4.5 | 6.11 | 8.63 | 10.20 |
-| `infoText` | `infoSubtle` | Info banner / pill | 4.5 | 5.72 | 7.15 | 8.31 |
-| `sidebarText` | `sidebarBackground` | Sidebar item | 4.5 | 15.34 | 15.00 | 17.06 |
-| `sidebarItemSelectedText` | `sidebarItemSelected` | Sidebar item, current page | 4.5 | 7.93 | 9.04 | 10.33 |
-| `inverseText` | `inverseBackground` | Toast / tooltip text | 4.5 | 17.11 | 16.15 | 15.00 |
-| `inverseAccentText` | `inverseBackground` | Toast action (Undo) | 4.5 | 6.92 | 8.06 | 7.48 |
+| Foreground                | Background            | Use                                | Need | Light | Dark  | Midnight |
+| ------------------------- | --------------------- | ---------------------------------- | ---- | ----- | ----- | -------- |
+| `text`                    | `background`          | Body text on tables, cards, inputs | 4.5  | 18.46 | 14.96 | 15.92    |
+| `text`                    | `backgroundPage`      | Body text on the page              | 4.5  | 16.98 | 16.15 | 17.06    |
+| `textSecondary`           | `background`          | Supporting text                    | 4.5  | 7.80  | 10.43 | 11.95    |
+| `textSecondary`           | `backgroundPage`      | Supporting text on the page        | 4.5  | 7.17  | 11.26 | 12.81    |
+| `textTertiary`            | `background`          | Hints, placeholders, zero amounts  | 4.5  | 5.31  | 7.37  | 8.45     |
+| `textTertiary`            | `backgroundHover`     | Hints on hover                     | 4.5  | 4.65  | 6.61  | 7.96     |
+| `accentContrast`          | `accent`              | Primary button label               | 4.5  | 6.47  | 4.82  | 4.82     |
+| `accentText`              | `background`          | Links, accent text                 | 4.5  | 6.47  | 6.92  | 7.93     |
+| `accentSubtleText`        | `accentSubtle`        | Selected pill / nav item           | 4.5  | 7.93  | 9.04  | 10.33    |
+| `focusRing`               | `background`          | Focus ring on surfaces             | 3    | 6.47  | 4.84  | 5.55     |
+| `focusRing`               | `backgroundSelected`  | Focus ring on a selected row       | 3    | 5.57  | 4.03  | 4.61     |
+| `borderControl`           | `background`          | Input / checkbox boundary          | 3    | 3.49  | 3.99  | 4.57     |
+| `numberPositive`          | `background`          | Positive amount                    | 4.5  | 6.44  | 9.59  | 10.99    |
+| `numberNegative`          | `background`          | Negative amount                    | 4.5  | 5.59  | 8.48  | 9.72     |
+| `numberNegative`          | `backgroundSelected`  | Negative amount, selected row      | 4.5  | 4.81  | 7.07  | 8.07     |
+| `errorText`               | `errorSubtle`         | Error banner / pill                | 4.5  | 5.08  | 6.99  | 7.81     |
+| `warningText`             | `warningSubtle`       | Warning banner / pill              | 4.5  | 6.13  | 10.69 | 12.02    |
+| `successText`             | `successSubtle`       | Success banner / pill              | 4.5  | 6.11  | 8.63  | 10.20    |
+| `infoText`                | `infoSubtle`          | Info banner / pill                 | 4.5  | 5.72  | 7.15  | 8.31     |
+| `sidebarText`             | `sidebarBackground`   | Sidebar item                       | 4.5  | 15.34 | 15.00 | 17.06    |
+| `sidebarItemSelectedText` | `sidebarItemSelected` | Sidebar item, current page         | 4.5  | 7.93  | 9.04  | 10.33    |
+| `inverseText`             | `inverseBackground`   | Toast / tooltip text               | 4.5  | 17.11 | 16.15 | 15.00    |
+| `inverseAccentText`       | `inverseBackground`   | Toast action (Undo)                | 4.5  | 6.92  | 8.06  | 7.48     |
 
 ### 2.5 Usage rules
 
@@ -497,7 +497,7 @@ WCAG 2.2 AA is the floor for every theme and both layouts.
 - Everything that can be done with a pointer can be done with the keyboard.
 - No traps. Tab always has a way out of every component.
 - Single-letter shortcuts act only when focus is not in a text field. See the
-  note on WCAG 2.1.4 in the decisions log.
+  note on WCAG 2.1.4 in the [decisions log](05-decisions-log.md).
 - The full key map is in [04-interaction-specs.md](04-interaction-specs.md) and
   is also available in the app from the `?` key, as today.
 
